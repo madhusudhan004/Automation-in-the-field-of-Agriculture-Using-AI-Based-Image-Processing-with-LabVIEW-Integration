@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 2
+names: ['Fresh Tomato', 'Rotten Tomato']
+
+roboflow:
+  workspace: hassan-sazil-vuojs
+  project: tomato-detection-fresh-or-rotten-n7ti6
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/hassan-sazil-vuojs/tomato-detection-fresh-or-rotten-n7ti6/dataset/1
